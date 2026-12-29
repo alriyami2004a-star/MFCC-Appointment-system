@@ -1,15 +1,19 @@
 appointments = [
-    ("Dr. Sara", "10:00"),
-    ("Dr. Mona", "11:00"),
-    ("Dr. Ali", "12:00")
+    ("Dr. Sara", "2026-12-29", "10:00"),
+    ("Dr. Mona", "2026-12-29", "11:00"),
+    ("Dr. Ali", "2026-12-29", "12:00")
 ]
 
 doctor = "Dr. Sara"
+requested_date = "2026-12-29"
 requested_time = "10:00"
+
 available = True
 
 for appointment in appointments:
-    if appointment[0] == doctor and appointment[1] == requested_time:
+    if (appointment[0] == doctor and
+        appointment[1] == requested_date and
+        appointment[2] == requested_time):
         available = False
         break
 
