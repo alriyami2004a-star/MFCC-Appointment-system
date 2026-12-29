@@ -21,3 +21,5 @@ if available:
     print("Appointment booked successfully")
 else:
     print("This appointment time is unavailable")
+    
+print("Version 2: Appointment date validation added")
